@@ -1,0 +1,64 @@
+.build-launch{
+  margin-top: 100px;
+  background-color: #471ea7;
+  padding: 10px 10px;
+  width: 110px;
+  height: 20px;
+  text-align: center;
+  border: none;
+  border-style: solid;
+  border-width: 0px;
+  border-radius: 5px;
+  
+}
+.build-launch::placeholder{
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: 399;
+}
+
+.idea-online{
+  text-align: center;
+  font-size: 56px;
+  font-family: sans-serif;
+  color: rgb(29, 30, 32);
+  font-weight: 399;
+  margin-top: 0px;
+}
+
+.ai-picture{
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+.ai-text{
+  color: rgb(29, 30, 32);
+  font-family: sans-serif;
+  font-size: 50px;
+  margin-top: 0px;
+  position: relative;
+  top: -1px;
+}
+
+.ai-about{
+   color: rgb(29, 30, 32);
+  font-family: sans-serif;
+  font-size: 16px;
+  margin-top: 0px;
+  position: relative;
+  margin-bottom: 10px;
+  top: -10px;
+}
+
+.website-builder{
+
+   color: rgb(29, 30, 32);
+  font-family: sans-serif;
+  font-size: 24px;
+  margin-top: 0px;
+  position: relative;
+  margin-bottom: 20px;
+  top: -1px;
+
+}
+

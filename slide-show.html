@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <style>
+
+    body {
+  background: #f5f5f5;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.slider {
+  width: 90%;
+  max-width: 1000px;
+  overflow: hidden;
+  position: relative;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px 0;
+}
+
+.profiles {
+  display: flex;
+  gap: 20px;
+  animation: scrollLoop 25s linear infinite;
+}
+
+.profile {
+  width: 180px;
+  height: 200px;
+  background-color: #673de6;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.profile img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Pause animation when hovered */
+.slider:hover .profiles {
+  animation-play-state: paused;
+}
+
+/* Continuous loop animation */
+@keyframes scrollLoop {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+
+
+  </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>slide-show</title>
+</head>
+<body>
+
+  <div class="slider">
+  <div class="profiles">
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 1">
+      <p><b>John Doe</b><br>Web Developer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 2">
+      <p><b>Mary Smith</b><br>UI Designer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 3">
+      <p><b>James Lee</b><br>Project Manager</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 4">
+      <p><b>Sarah Jones</b><br>Backend Engineer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 5">
+      <p><b>Daniel Kim</b><br>DevOps Specialist</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 6">
+      <p><b>Lucy Adams</b><br>QA Analyst</p>
+    </div>
+
+    <!-- Duplicate set for seamless looping -->
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 1">
+      <p><b>John Doe</b><br>Web Developer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 2">
+      <p><b>Mary Smith</b><br>UI Designer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 3">
+      <p><b>James Lee</b><br>Project Manager</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 4">
+      <p><b>Sarah Jones</b><br>Backend Engineer</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 5">
+      <p><b>Daniel Kim</b><br>DevOps Specialist</p>
+    </div>
+    <div class="profile">
+      <img src="https://via.placeholder.com/80" alt="Profile 6">
+      <p><b>Lucy Adams</b><br>QA Analyst</p>
+    </div>
+  </div>
+</div>
+
+  
+  
+  
+  
+</body>
+</html>

@@ -1,0 +1,17 @@
+a{
+      text-decoration: none;
+      padding: 10px;
+      background-color: lightpink;
+      border-radius: 7px;
+      color: blue;
+      display: inline-block;
+      transition: background-color 15s, color 5s linear, border-radius 10s ease-in;
+
+    }
+
+    a:hover{
+      background-color: lightseagreen;
+      color: black;
+      border-radius: 30px;
+   
+    }
